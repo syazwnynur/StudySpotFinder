@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_primary">#6A1B9A</color>   <!-- Deep Purple -->
+    <color name="purple_dark">#4A148C</color>
+    <color name="purple_light">#8E24AA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pastel_yellow">#FFF7CC</color>
+    <color name="light_yellow">#FFF9E6</color>
+
+</resources>

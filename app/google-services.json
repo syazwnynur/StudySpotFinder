@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1020634408760",
+    "project_id": "studyspotfinder-ca991",
+    "storage_bucket": "studyspotfinder-ca991.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1020634408760:android:a5aa0fe73fc65e0fbc03cd",
+        "android_client_info": {
+          "package_name": "com.example.studyspotfinder"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1020634408760-3jj8ob3hmfdoael5qhgo5mk3rdlmakao.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.studyspotfinder",
+            "certificate_hash": "3807e1aa55b083f3a04f53a805383a4d7823dad5"
+          }
+        },
+        {
+          "client_id": "1020634408760-1ojtn4ghfof52u3b4t97l5s6bl2nfve8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0YYZCsc-lDDsJ_68NaIwOuaPxPVaN5jo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1020634408760-1ojtn4ghfof52u3b4t97l5s6bl2nfve8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
